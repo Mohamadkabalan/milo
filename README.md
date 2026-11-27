@@ -32,6 +32,8 @@ npm install && npm run dev
 
 The app is served on http://localhost:8000. To make a user an admin, set `is_admin = 1` on their row in `users`.
 
+On first start MySQL loads `docker-compose/mysql/init_db.sql`, which creates a local admin user `admin@example.com` with the password `password`. It is for local development only: change it, or remove that row, before deploying anywhere.
+
 ## Data model
 
 - `questions` (question, weight)
